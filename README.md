@@ -68,7 +68,7 @@ My best work is pinned right below this README. Each repository includes a descr
 
 | Repository | Stack | Description |
 | :-- | :-- | :-- |
-| [CPlusPlus_Projects](https://github.com/borceaionut/CPlusPlus_Projects) | C++ · Java · Python | Organized collection of academic and personal projects |
+| [CPlusPlus_Projects](https://github.com/borceaionut/CPlusPlus_Projects) | C++ | Organized collection of academic and personal projects |
 | [proiect-java-echipa](https://github.com/borceaionut/proiect-java-echipa) | Java | Team project in Java |
 
 Game projects are available on **[itch.io](https://borcea-ionut.itch.io/)**.
