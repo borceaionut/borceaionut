@@ -86,6 +86,27 @@ Game projects are available on **[itch.io](https://borcea-ionut.itch.io/)**.
 
 ---
 
-## 🤝 Let's connect
+<h2>🤝 Let's connect</h2>
 
-I'm open to feedback, collaborations and internship opportunities in software engineering and game development. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/borcea-ionut-53bb82233) or by [email](mailto:i.borcea33@gmail.com).
+<p>
+  I'm open to feedback, collaborations and internship opportunities
+  in software engineering and game development. Feel free to reach out!
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/borcea-ionut-53bb82233">
+    <img
+      src="https://img.icons8.com/color/48/linkedin.png"
+      width="20"
+      alt="LinkedIn"
+    />
+    &nbsp; Connect with me on LinkedIn
+  </a>
+</p>
+
+<p>
+  <a href="mailto:i.borcea33@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" alt="Gmail" />
+    &nbsp; Send me an email
+  </a>
+</p>
