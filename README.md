@@ -73,9 +73,15 @@ Where I spend my time, repository by repository. The commit counts include only 
 
 And how my commits are split between languages across all repositories:
 
-<p align="center">
-  <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=borceaionut&theme=github_dark" alt="Share of my commits by language">
-</p>
+And here's a breakdown of the languages in my public repositories:
+
+<div align="center">
+
+### 💻 Languages in my projects
+
+![Languages in my repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=borceaionut&layout=compact&theme=tokyonight&hide_border=true&title_color=36c5f0&text_color=c9d1d9&bg_color=0d1117)
+
+</div>
 
 ---
 
