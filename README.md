@@ -71,8 +71,6 @@ Where I spend my time, repository by repository. The commit counts include only 
 | [CPlusPlus_Projects](https://github.com/borceaionut/CPlusPlus_Projects) | C++ | ![commits](https://img.shields.io/github/commit-activity/y/borceaionut/CPlusPlus_Projects?authorFilter=borceaionut&label=commits&style=flat-square&labelColor=161b22&color=30363d) | ![last update](https://img.shields.io/github/last-commit/borceaionut/CPlusPlus_Projects?label=updated&style=flat-square&labelColor=161b22&color=30363d) |
 | [proiect-java-echipa](https://github.com/borceaionut/proiect-java-echipa) | Java | ![commits](https://img.shields.io/github/commit-activity/y/borceaionut/proiect-java-echipa?authorFilter=borceaionut&label=commits&style=flat-square&labelColor=161b22&color=30363d) | ![last update](https://img.shields.io/github/last-commit/borceaionut/proiect-java-echipa?label=updated&style=flat-square&labelColor=161b22&color=30363d) |
 
-And how my commits are split between languages across all repositories:
-
 And here's a breakdown of the languages in my public repositories:
 
 <div align="center">
@@ -82,6 +80,17 @@ And here's a breakdown of the languages in my public repositories:
 ![Languages in my repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=borceaionut&layout=compact&theme=tokyonight&hide_border=true&title_color=36c5f0&text_color=c9d1d9&bg_color=0d1117)
 
 </div>
+
+
+---
+
+## 🐍 My contribution journey
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borceaionut/borceaionut/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/borceaionut/borceaionut/output/github-snake.svg">
+  <img alt="Animated snake over my GitHub contribution graph" src="https://raw.githubusercontent.com/borceaionut/borceaionut/output/github-snake.svg">
+</picture>
 
 ---
 
